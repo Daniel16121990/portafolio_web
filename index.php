@@ -117,8 +117,8 @@
                     <div class="w-80 h-80 md:w-96 md:h-96 relative">
                         <div class="absolute inset-0 border-2 border-hacker-green/30 rounded-full animate-spin-slow"></div>
                         <div class="absolute inset-4 border border-hacker-cyan/30 rounded-full animate-spin-reverse"></div>
-                        <div class="absolute inset-0 flex items-center justify-center">
-                            <i class="fas fa-microchip text-9xl text-hacker-green/20"></i>
+                        <div class="absolute inset-8 rounded-full overflow-hidden border-2 border-hacker-green/50 shadow-[0_0_20px_rgba(0,255,65,0.2)] z-10">
+                            <img src="imagenes/yo.jpeg" alt="Daniel Perez" class="w-full h-full object-cover opacity-90 grayscale hover:grayscale-0 transition-all duration-500">
                         </div>
                         
                         <div class="absolute inset-0 bg-gradient-to-t from-hacker-black via-transparent to-transparent"></div>
